@@ -1,9 +1,9 @@
 class Manta < Formula
   desc "Sleek Go CLI, TUI & macOS menu bar proxy manager with embedded mihomo engine"
   homepage "https://github.com/0xfelixli/manta"
-  url "https://github.com/0xfelixli/manta/releases/download/v0.5.0/manta-darwin-arm64.tar.gz"
-  version "0.5.0"
-  sha256 "06e44771f10e90e8d2ace3270a5e110ae126b8b5c248141b10235db599a6edc7"
+  url "https://github.com/0xfelixli/manta/releases/download/v0.5.1/manta-darwin-arm64.tar.gz"
+  version "0.5.1"
+  sha256 "14b49c809c4f25d38f5393f1c4b4ab107e82219552c4bfc99768f6f303e88bd6"
   license "MIT"
 
   def install
