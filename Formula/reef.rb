@@ -1,17 +1,17 @@
 class Reef < Formula
   desc "Single-binary local AI gateway, failover router, WebUI & 5-tab TUI for coding agents"
   homepage "https://github.com/0xfelixli/reef"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_arm do
-    url "https://github.com/0xfelixli/reef/releases/download/v0.1.0/reef-darwin-arm64.tar.gz"
-    sha256 "043e856380dfa8d0bb00ccd21b1cd300720538252b04a9cec7ceab733fffd71a"
+    url "https://github.com/0xfelixli/reef/releases/download/v0.2.0/reef-darwin-arm64.tar.gz"
+    sha256 "694c1c9b0b30b30ce299c8878b1d9ad66320c88bc77723a217255d1ef65bcd0e"
   end
 
   on_intel do
-    url "https://github.com/0xfelixli/reef/releases/download/v0.1.0/reef-darwin-amd64.tar.gz"
-    sha256 "fe4b4c310f4c7959254e07211723ce9b243e069890be49ca136def9ba1f5c458"
+    url "https://github.com/0xfelixli/reef/releases/download/v0.2.0/reef-darwin-amd64.tar.gz"
+    sha256 "b674155dd19b7434eb41895e88d6ad7c00e61fb5119089138206131befc6e757"
   end
 
   def install
